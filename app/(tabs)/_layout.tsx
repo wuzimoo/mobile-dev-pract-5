@@ -25,6 +25,12 @@ export default function TabLayout() {
           title: 'Профіль — BOLOHAN',
         }}
       />
+      <Tabs.Screen
+        name="practical5"
+        options={{
+          title: 'Практична 5 — BOLOHAN',
+        }}
+      />
     </Tabs>
   );
 }

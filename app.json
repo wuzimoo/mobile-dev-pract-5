@@ -13,7 +13,11 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Потрібен доступ до камери для Практичної 5 BOLOHAN.",
+        "NSMicrophoneUsageDescription": "Потрібен доступ до мікрофона для Практичної 5 BOLOHAN."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -22,6 +26,10 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO"
+      ],
       "predictiveBackGestureEnabled": false
     },
     "web": {
